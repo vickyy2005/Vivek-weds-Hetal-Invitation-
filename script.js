@@ -1578,8 +1578,54 @@ const MUSIC = (function () {
     btn = document.getElementById('musicBtn');
     if (!audio) { if (btn) btn.hidden = true; return; }
     audio.loop = true;
+
+    // Cache audio into an in-memory Blob URL so looping never stalls on servers
+    // without HTTP Range (206 Partial Content) support (e.g. python http.server).
+    let blobUrl = '';
+    const origSrc = audio.getAttribute('src') || 'assets/music/music.mp3';
+    if (typeof window.fetch === 'function' && typeof URL !== 'undefined' && URL.createObjectURL) {
+      window.fetch(origSrc)
+        .then((r) => (r.ok ? r.blob() : null))
+        .then((blob) => {
+          if (!blob) return;
+          blobUrl = URL.createObjectURL(blob);
+          // If playback hasn't started yet, switch immediately before first play
+          if (audio.paused && audio.currentTime === 0) {
+            audio.src = blobUrl;
+            audio.loop = true;
+          }
+        })
+        .catch(() => {});
+    }
+
+    const restartLoop = () => {
+      if (userPaused || awayPaused) return;
+      if (blobUrl && audio.src !== blobUrl) {
+        audio.src = blobUrl;
+        audio.loop = true;
+      }
+      try { audio.currentTime = 0; } catch (_) {}
+      audio.muted = false;
+      try { audio.volume = VOLUME; } catch (_) {}
+      const p = audio.play();
+      if (p && p.catch) p.catch(() => start());
+    };
+
     audio.addEventListener('playing', () => { disarm(); setUI(true); fadeIn(); });
-    audio.addEventListener('pause', () => setUI(false));
+    audio.addEventListener('pause', () => {
+      if (audio.ended && !userPaused && !awayPaused) {
+        restartLoop();
+        return;
+      }
+      setUI(false);
+    });
+    audio.addEventListener('ended', restartLoop);
+    audio.addEventListener('timeupdate', () => {
+      if (userPaused || awayPaused) return;
+      if (audio.duration && isFinite(audio.duration) && audio.duration > 1 && audio.currentTime >= audio.duration - 0.18) {
+        restartLoop();
+      }
+    });
     audio.addEventListener('error', onError);
     /* the fetch starts at parse time, long before this deferred script */
     if (audio.error) onError();
