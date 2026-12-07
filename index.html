@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta name="color-scheme" content="only light">
+<style>:root,html,body{color-scheme:only light}</style>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#e6dcd2" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>વિવેક અને હેતલ — લગ્ન નિમંત્રણ</title>
+
+  <!-- The date stays out of every meta line — it is the scratch card's
+       payoff, and a share preview must not give it away. -->
+  <meta name="description" content="વિવેક અને હેતલ આપને રાજકોટ, ગુજરાત ખાતે તેમના શુભ લગ્નોત્સવમાં પધારવા હાર્દિક આમંત્રણ પાઠવે છે." />
+
+  <!-- og:image is absolute for WhatsApp / iMessage / social scrapers -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="વિવેક અને હેતલ" />
+  <meta property="og:url" content="https://vatsal-happy.thecreativeaffair.co.in" />
+  <meta property="og:title" content="વિવેક અને હેતલ — લગ્ન નિમંત્રણ" />
+  <meta property="og:description" content="વિવેક અને હેતલ આપને રાજકોટ, ગુજરાત ખાતે તેમના શુભ લગ્નોત્સવમાં પધારવા હાર્દિક આમંત્રણ પાઠવે છે." />
+  <meta property="og:image" content="https://vatsal-happy.thecreativeaffair.co.in/assets/og_share.jpg" />
+  <meta property="og:image:secure_url" content="https://vatsal-happy.thecreativeaffair.co.in/assets/og_share.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1080" />
+  <meta property="og:image:height" content="1920" />
+  <meta property="og:image:alt" content="વિવેક અને હેતલ — લગ્ન નિમંત્રણ" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="વિવેક અને હેતલ — લગ્ન નિમંત્રણ" />
+  <meta name="twitter:description" content="રાજકોટ, ગુજરાત" />
+  <meta name="twitter:image" content="https://vatsal-happy.thecreativeaffair.co.in/assets/og_share.jpg" />
+
+  <!-- Fonts:
+       Rasa / Noto Serif Gujarati = Gujarati display & couple names
+       Anastasia Script   = Latin fallback
+       Great Vibes        = script fallback
+       Bodoni Moda        = numerals / date fallback
+       Cinzel             = caps fallback
+       Cormorant Garamond = body fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@400;500;600;700&family=Rasa:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="assets/intro/intro.webp?v=4" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/hero/hero_bg.webp?v=2" />
+
+  <link rel="preload" as="font" type="font/woff2" href="assets/font/anastasia_script.woff2" crossorigin />
+  <link rel="stylesheet" href="style.css?v=47" />
+</head>
+<body>
+
+<div id="device-frame">
+
+  <!-- ============================================================
+       Section 1: Intro  (tap-to-open envelope)
+       intro.mp4 is an ivory envelope with a pearl-trimmed flap and the
+       red YV wax seal; the tap lifts the flap. The film is silent. When it ends a blush veil
+       comes up over it and hands to the hero.
+       ============================================================ -->
+  <div class="intro-screen" id="introScreen" role="button" tabindex="0" aria-label="લગ્ન નિમંત્રણ — ખોલવા માટે ટૅપ કરો">
+    <video
+      id="introVideo"
+      class="intro-video"
+      poster="assets/intro/intro.webp?v=4"
+      muted
+      playsinline
+      webkit-playsinline
+      disableremoteplayback
+      disablepictureinpicture
+      preload="auto"
+      aria-hidden="true"
+    ></video>
+
+    <button id="beginButton" class="begin-button" type="button" tabindex="0">
+      <span class="begin-main">ખોલવા માટે ટૅપ કરો</span>
+    </button>
+  </div>
+  <div class="blush-veil" id="blushVeil" aria-hidden="true"></div>
+
+
+  <!-- ============================================================
+       Section 2: Hero  (the garden courtyard)
+       hero_bg.mp4 is a pergola garden under a pastel sky: a held camera
+       with the leaves, fountain and peacocks moving. It LOOPS — the file
+       has its last second cross-faded onto its first, baked in, so the
+       wrap is an ordinary frame step (the supplied cut snapped the leaves
+       back every 6.5s).
+       The jasmine boughs (hanging_left / hanging_right) are drawn on the
+       same 941x1672 canvas as each other and hang from the top edge,
+       swaying on their own clocks. The names stand in the open sky
+       between them.
+       ============================================================ -->
+  <section class="hero-screen" id="hero" aria-label="વિવેક અને હેતલ">
+    <div class="hero-film" aria-hidden="true">
+      <video
+        class="hero-bg"
+        id="heroBg"
+        src="assets/hero/hero_bg.mp4?v=2"
+        poster="assets/hero/hero_bg.webp?v=2"
+        muted
+        loop
+        playsinline
+        webkit-playsinline
+        preload="auto"
+        disablepictureinpicture
+        disableremoteplayback
+      ></video>
+    </div>
+
+    <img class="hero-bough hero-bough--left" src="assets/hero/hanging_left.webp" alt="" aria-hidden="true" draggable="false" />
+    <img class="hero-bough hero-bough--right" src="assets/hero/hanging_right.webp" alt="" aria-hidden="true" draggable="false" />
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">શુભ લગ્નોત્સવ</p>
+      <h1 class="hero-names">
+        <span class="hn-line hn-line--groom">વિવેક</span>
+        <span class="hn-amp" aria-hidden="true">&amp;</span>
+        <span class="hn-line hn-line--bride">હેતલ</span>
+      </h1>
+      <p class="hero-place">રાજકોટ, ગુજરાત</p>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true">
+      <span class="scroll-cue-label">સ્ક્રોલ કરો</span>
+      <span class="scroll-arrows"><i></i><i></i><i></i></span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Section 2B: Moments to Treasure (Our Moments)
+       ============================================================ -->
+  <section class="moments-section" id="moments" aria-label="અમારી યાદગાર પળો">
+    <div class="moments-film" aria-hidden="true">
+      <video
+        class="moments-bg"
+        id="momentsFilm"
+        data-src="assets/blessings/blessing_bg.mp4"
+        poster="assets/blessings/blessing_bg.webp"
+        muted
+        loop
+        playsinline
+        webkit-playsinline
+        preload="none"
+        disablepictureinpicture
+        disableremoteplayback
+      ></video>
+    </div>
+    <div class="moments-content">
+      <div class="section-heading">
+        <span class="eyebrow">સુંદર સંભારણાં</span>
+        <h2>અમારી પળો</h2>
+        <p class="moments-sub">નાની નાની ખુશીઓ. જીવનભરની યાદો.</p>
+      </div>
+      <div class="gallery" aria-label="યુગલ ફોટો ગેલેરી" aria-roledescription="carousel">
+        <div class="gallery-track" id="galleryTrack"></div>
+      </div>
+      <div class="gallery-controls">
+        <span id="photo-count" aria-live="off">01 / 16</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Section 3: Scratch the date
+       Every layer here is drawn on the same 941x1672 canvas, so the
+       stage is that aspect and the frame, the foil and the heading are
+       placed in its percentages. The oval aperture was measured off
+       scratch_frame.webp (cream flood-fill): 9.67% / 40.49% / 81.08% /
+       19.56%, held 4px inside so the foil never laps the gold rim.
+       ============================================================ -->
+  <section class="scratch-section" id="scratchSection" aria-label="લગ્નની તારીખ જોવા માટે સ્ક્રેચ કરો">
+    <div class="scratch-bg" aria-hidden="true"></div>
+    <canvas class="petal-canvas" id="petalCanvas" aria-hidden="true"></canvas>
+
+    <div class="scratch-stage" id="scratchStage">
+      <header class="scratch-heading">
+        <p class="sh-eyebrow">તારીખ સાચવી રાખજો</p>
+        <div class="sh-ornament" aria-hidden="true">
+          <span class="sh-rule"></span><span class="sh-diamond"></span><span class="sh-rule"></span>
+        </div>
+      </header>
+
+      <img class="scratch-frame-img" src="assets/scratch/scratch_frame.webp" alt="" aria-hidden="true" draggable="false" />
+
+      <div class="scratch-aperture" id="scratchAperture">
+        <div class="scratch-reveal" id="scratchReveal" aria-live="polite">
+          <p class="sd-weekday" aria-hidden="true">રવિવાર</p>
+          <p class="sd-date" aria-hidden="true">૧૩ ડિસેમ્બર</p>
+          <p class="sd-year" aria-hidden="true">૨૦૨૬</p>
+          <span class="sd-sr">રવિવાર, ૧૩ ડિસેમ્બર ૨૦૨૬</span>
+        </div>
+
+        <canvas class="scratch-canvas" id="scratchCanvas" aria-label="લગ્નની તારીખ જોવા અહીં સ્ક્રેચ કરો"></canvas>
+        <canvas class="sand-canvas" id="sandCanvas" aria-hidden="true"></canvas>
+        <div class="scratch-glint" aria-hidden="true"></div>
+        <p class="scratch-hint" id="scratchHint" aria-hidden="true">હળવેથી અહીં સ્ક્રેચ કરો</p>
+        <div class="scratch-glow" id="scratchGlow" aria-hidden="true"></div>
+      </div>
+
+      <!-- the instruction waits below the frame, where the plate will
+           arrive: one slot, the cue fading as the plate pops into it -->
+      <div class="scratch-after">
+        <p class="sh-cta">તારીખ જાણવા સ્ક્રેચ કરો</p>
+        <button class="date-cta" id="dateCta" type="button" aria-label="નિમંત્રણ પત્રિકા ખોલો">
+          <span class="dc-plate" aria-hidden="true"></span>
+          <span class="dc-inner">
+            <span class="dc-ornament" aria-hidden="true"></span>
+            <span class="dc-label">નિમંત્રણ પત્રિકા ખોલો</span>
+            <span class="dc-ornament" aria-hidden="true"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Section 4: The invitation
+       ============================================================ -->
+  <section class="invite-screen" id="invite" aria-label="લગ્ન નિમંત્રણ">
+    <div class="inv-card">
+      <img class="inv-card__paper" src="assets/invite/invite_card.webp" alt="" aria-hidden="true" draggable="false" loading="lazy" decoding="async" />
+
+      <div class="invite-content">
+        <img class="inv-mark" src="assets/invite/lord_Ganesha.webp" alt="શ્રી ગણેશ" width="1254" height="1254" />
+
+        <p class="inv-sacred">||&nbsp;શ્રી ગણેશાય નમઃ&nbsp;||</p>
+        <p class="inv-sacred">||&nbsp;આઈ શ્રી ખોડિયાર&nbsp;||</p>
+
+        <p class="inv-request" data-split="words">શુભ લગ્નોત્સવના માંગલિક પ્રસંગે<br>આપની સ્નેહભરી ઉપસ્થિતિ માટે હાર્દિક નિમંત્રણ</p>
+
+        <h2 class="inv-name inv-name--groom">વિવેક</h2>
+        <p class="inv-parents inv-parents--groom">(શ્રીમતી હંસાબેન અને<br>શ્રી ઘેલાભાઈ ઉકાભાઈ રાઠોડના સુપુત્ર)</p>
+
+        <p class="inv-amp" aria-hidden="true">&amp;</p>
+
+        <h2 class="inv-name inv-name--bride">હેતલ</h2>
+        <p class="inv-parents inv-parents--bride">(સ્વ. શ્રીમતી ભારતીબેન અને<br>સ્વ. શ્રી અશોકભાઈ કાનજીભાઈ વાઘેલાની સુપુત્રી)</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       Section 5: The celebrations
+       ============================================================ -->
+  <section class="events" id="events" aria-label="માંગલિક પ્રસંગો">
+
+    <article class="ev-card ev-card--open" id="ev-chowki" style="--ev-from: 251, 222, 208;" aria-label="મંડપ મુહૂર્ત">
+      <div class="ev-film" aria-hidden="true">
+        <video class="ev-bg" data-src="assets/event/mata_ki_chwoki.mp4?v=2" poster="assets/event/mata_ki_chwoki.webp?v=2" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback></video>
+      </div>
+      <div class="ev-shade" aria-hidden="true"></div>
+      <div class="ev-top">
+        <h3 class="ev-name">મંડપ<br>મુહૂર્ત</h3>
+        <p class="ev-date" data-split="chars">શનિવાર, ૧૨ ડિસેમ્બર ૨૦૨૬</p>
+      </div>
+      <div class="ev-foot">
+        <span class="ev-foot-rule" aria-hidden="true"></span>
+        <p class="ev-venue">મયુર રેસ્ટોરન્ટ અને બેન્ક્વેટ</p>
+        <p class="ev-addr">સુથાર કારખાના, ગેલેક્સી, નરોડા, અમદાવાદ, ગુજરાત - ૩૮૨૩૩૦</p>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Mayur+Restaurant+%26+Banquet+Suthar+Karkhana+Galaxy+Naroda+Ahmedabad+Gujarat+382330" target="_blank" rel="noopener">રસ્તો જુઓ</a>
+      </div>
+    </article>
+
+    <article class="ev-card ev-card--open" id="ev-mehendi" style="--ev-from: 112, 40, 18;" aria-label="હલ્દી રસમ">
+      <div class="ev-film" aria-hidden="true">
+        <video class="ev-bg" data-src="assets/event/mehendi.mp4?v=2" poster="assets/event/mehendi.webp?v=2" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback></video>
+      </div>
+      <div class="ev-shade" aria-hidden="true"></div>
+      <div class="ev-top">
+        <h3 class="ev-name"><span class="ev-kicker">હલ્દી ઉત્સવ</span>હલ્દી રસમ</h3>
+        <p class="ev-date" data-split="chars">શનિવાર, ૧૨ ડિસેમ્બર ૨૦૨૬</p>
+      </div>
+      <div class="ev-foot">
+        <p class="ev-time" data-split="chars">સવારે ૧૦:૦૦ કલાકથી</p>
+        <span class="ev-foot-rule" aria-hidden="true"></span>
+        <p class="ev-venue">મયુર રેસ્ટોરન્ટ અને બેન્ક્વેટ</p>
+        <p class="ev-addr">સુથાર કારખાના, ગેલેક્સી, નરોડા, અમદાવાદ, ગુજરાત - ૩૮૨૩૩૦</p>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Mayur+Restaurant+%26+Banquet+Suthar+Karkhana+Galaxy+Naroda+Ahmedabad+Gujarat+382330" target="_blank" rel="noopener">રસ્તો જુઓ</a>
+      </div>
+    </article>
+
+    <article class="ev-card ev-card--open ev-card--night" id="ev-dandiya" style="--ev-from: 240, 190, 96;" aria-label="ગરબા નાઈટ">
+      <div class="ev-film" aria-hidden="true">
+        <video class="ev-bg" data-src="assets/event/garba.mp4?v=1" poster="assets/event/garba.webp?v=1" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback></video>
+      </div>
+      <div class="ev-shade" aria-hidden="true"></div>
+      <div class="ev-top">
+        <h3 class="ev-name">ગરબા<br>નાઈટ</h3>
+        <p class="ev-date" data-split="chars">શનિવાર, ૧૨ ડિસેમ્બર ૨૦૨૬</p>
+      </div>
+      <div class="ev-foot">
+        <p class="ev-time" data-split="chars">રાત્રે ૮:૦૦ કલાકથી</p>
+        <span class="ev-foot-rule" aria-hidden="true"></span>
+        <p class="ev-venue">મયુર રેસ્ટોરન્ટ અને બેન્ક્વેટ</p>
+        <p class="ev-addr">સુથાર કારખાના, ગેલેક્સી, નરોડા, અમદાવાદ, ગુજરાત - ૩૮૨૩૩૦</p>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Mayur+Restaurant+%26+Banquet+Suthar+Karkhana+Galaxy+Naroda+Ahmedabad+Gujarat+382330" target="_blank" rel="noopener">રસ્તો જુઓ</a>
+      </div>
+    </article>
+
+    <article class="ev-card ev-card--open ev-card--night" id="ev-dinner" style="--ev-from: 16, 9, 29;" aria-label="ડિનર સમારંભ">
+      <div class="ev-film" aria-hidden="true">
+        <video class="ev-bg" data-src="assets/event/dinner.mp4?v=1" poster="assets/event/dinner.webp?v=1" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback></video>
+      </div>
+      <div class="ev-shade" aria-hidden="true"></div>
+      <div class="ev-top">
+        <h3 class="ev-name"><span class="ev-kicker">સ્નેહ ભોજન</span>ડિનર સમારંભ</h3>
+        <p class="ev-date" data-split="chars">શનિવાર, ૧૨ ડિસેમ્બર ૨૦૨૬</p>
+      </div>
+      <div class="ev-foot">
+        <p class="ev-time" data-split="chars">રાત્રે ૯:૦૦ કલાકથી</p>
+        <span class="ev-foot-rule" aria-hidden="true"></span>
+        <p class="ev-venue">મયુર રેસ્ટોરન્ટ અને બેન્ક્વેટ</p>
+        <p class="ev-addr">સુથાર કારખાના, ગેલેક્સી, નરોડા, અમદાવાદ, ગુજરાત - ૩૮૨૩૩૦</p>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Mayur+Restaurant+%26+Banquet+Suthar+Karkhana+Galaxy+Naroda+Ahmedabad+Gujarat+382330" target="_blank" rel="noopener">રસ્તો જુઓ</a>
+      </div>
+    </article>
+
+    <article class="ev-card ev-card--night" id="ev-wedding" style="--ev-from: 36, 12, 28;" aria-label="શુભ લગ્ન">
+      <div class="ev-film" aria-hidden="true">
+        <video class="ev-bg" data-src="assets/event/wedding.mp4?v=2" poster="assets/event/wedding.webp?v=2" muted loop playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback></video>
+      </div>
+      <div class="ev-shade" aria-hidden="true"></div>
+      <div class="ev-top">
+        <h3 class="ev-name">શુભ લગ્ન</h3>
+        <p class="ev-date" data-split="chars">રવિવાર, ૧૩ ડિસેમ્બર ૨૦૨૬</p>
+      </div>
+      <div class="ev-foot">
+        <span class="ev-foot-rule" aria-hidden="true"></span>
+        <p class="ev-venue">પુરુષાર્થી નગર, ઝવેરી પાર્ક</p>
+        <p class="ev-addr">જૈન દેરાસર, જુના વાડજ</p>
+        <a class="ev-map" href="https://www.google.com/maps/search/?api=1&amp;query=Purusharthi+Nagar+Zaveri+Park+Jain+Derasar+Juna+Vadaj" target="_blank" rel="noopener">રસ્તો જુઓ</a>
+      </div>
+    </article>
+
+  </section>
+
+
+  <!-- ============================================================
+       Section 6: The countdown
+       ============================================================ -->
+  <section class="cd-screen" id="countdown" aria-label="લગ્નની શુભ ઘડીની પ્રતીક્ષા">
+    <div class="cd-film" aria-hidden="true">
+      <video class="cd-bg" id="cdFilm" data-src="assets/maps_and_countdown/bg_maps.mp4" poster="assets/maps_and_countdown/bg_maps.webp" muted playsinline webkit-playsinline preload="none" disablepictureinpicture disableremoteplayback></video>
+    </div>
+
+    <div class="cd-content">
+      <div class="cd-main">
+      <h2 class="cd-head">શુભ ઘડીની પ્રતીક્ષા</h2>
+
+      <div class="cd-garland" id="countdownClock" role="timer" aria-live="off">
+        <img class="cd-garland__art" src="assets/maps_and_countdown/countdown_garland.webp" alt="" aria-hidden="true" width="1200" height="420" draggable="false" />
+        <!-- the doves are cut out of the garland onto their own full-size
+             layers, so each can bob on its beak, which holds the ribbon -->
+        <img class="cd-dove cd-dove--l" src="assets/maps_and_countdown/countdown_dove_l.webp" alt="" aria-hidden="true" width="1200" height="420" draggable="false" />
+        <img class="cd-dove cd-dove--r" src="assets/maps_and_countdown/countdown_dove_r.webp" alt="" aria-hidden="true" width="1200" height="420" draggable="false" />
+        <div class="cd-cell cd-cell--1"><span class="cd-num" data-unit="d">00</span><span class="cd-lbl">દિવસ</span></div>
+        <div class="cd-cell cd-cell--2"><span class="cd-num" data-unit="h">00</span><span class="cd-lbl">કલાક</span></div>
+        <div class="cd-cell cd-cell--3"><span class="cd-num" data-unit="m">00</span><span class="cd-lbl">મિનિટ</span></div>
+        <div class="cd-cell cd-cell--4"><span class="cd-num" data-unit="s">00</span><span class="cd-lbl">સેકન્ડ</span></div>
+      </div>
+      <p class="cd-done" id="countdownDone" hidden>માંગલિક ઉત્સવનો શુભારંભ થયો છે</p>
+
+      <!-- Google Calendar template link: the wedding, 3 PM IST
+           (09:30 UTC) -->
+      <a class="cd-cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=%E0%AA%B5%E0%AA%BF%E0%AA%B5%E0%AB%87%E0%AA%95%20%E0%AA%85%E0%AA%A8%E0%AB%87%20%E0%AA%B9%E0%AB%87%E0%AA%A4%E0%AA%B2%20%E2%80%94%20%E0%AA%B6%E0%AB%81%E0%AA%AD%20%E0%AA%B2%E0%AA%97%E0%AB%8D%E0%AA%A8&amp;dates=20261213T093000Z%2F20261213T183000Z&amp;ctz=Asia%2FKolkata&amp;details=%E0%AA%B5%E0%AA%BF%E0%AA%B5%E0%AB%87%E0%AA%95%20%E0%AA%85%E0%AA%A8%E0%AB%87%20%E0%AA%B9%E0%AB%87%E0%AA%A4%E0%AA%B2%E0%AA%A8%E0%AB%8B%20%E0%AA%B6%E0%AB%81%E0%AA%AD%20%E0%AA%B2%E0%AA%97%E0%AB%8D%E0%AA%A8%E0%AB%8B%E0%AA%A4%E0%AB%8D%E0%AA%B8%E0%AA%B5%2C%20Purusharthi%20Nagar%2C%20Zaveri%20Park%2C%20Jain%20Derasar%2C%20Juna%20Vadaj.&amp;location=Purusharthi%20Nagar%2C%20Zaveri%20Park%2C%20Jain%20Derasar%2C%20Juna%20Vadaj" target="_blank" rel="noopener">
+        <span class="cd-cal__label">ગૂગલ કેલેન્ડરમાં ઉમેરો</span>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       Section 7: Best Wishes for Vivek & Hetal
+       Living Wishes Wall & 3D Interactive Carousel Deck
+       Connected to Google Sheets & Edge Cache via /api/wishes
+       ============================================================ -->
+  <section class="wishes-screen" id="wishes" aria-label="વિવેક અને હેતલ માટે શુભેચ્છાઓ અને આશીર્વાદ">
+    <div class="wishes-inner">
+      <div class="wishes-header">
+        <span class="wishes-eyebrow">પ્રેમ અને આશીર્વાદના શબ્દો</span>
+        <h2 class="wishes-title">વિવેક અને હેતલ માટે શુભેચ્છાઓ</h2>
+        <p class="wishes-subtitle">નવદંપતી માટે આપના હૃદયપૂર્વકના આશીર્વાદ લખો. આપના પ્રેમાળ શબ્દો સૌ મહેમાનો માટે ચમકશે અને અમારી સ્મૃતિપોથીમાં હંમેશા સચવાઈ રહેશે.</p>
+      </div>
+
+      <!-- The Wish Submission Form -->
+      <div class="wish-form-wrapper">
+        <form class="wish-form" id="wishForm" novalidate>
+          <!-- Anti-bot honeypot -->
+          <div class="wish-honeypot" aria-hidden="true">
+            <input type="text" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <div class="wish-field">
+            <label class="wish-label" for="wishName">આપનું નામ</label>
+            <input class="wish-input" id="wishName" type="text" placeholder="દા.ત. રાજેશ અને સુનિતા શાહ" required maxlength="60" autocomplete="name" />
+          </div>
+
+          <div class="wish-field">
+            <label class="wish-label" for="wishMessage">આપનો આશીર્વાદ / શુભેચ્છા</label>
+            <textarea class="wish-textarea" id="wishMessage" rows="3" placeholder="નવદંપતી માટે આપના હૃદયપૂર્વકના આશીર્વાદ અને શુભેચ્છાઓ લખો..." required maxlength="250"></textarea>
+            <div class="wish-field-footer">
+              <span class="wish-note">સર્વ મહેમાનો જોઈ શકશે ✦ યુગલ માટે સચવાયેલ</span>
+              <span class="wish-char-count" id="wishCharCount">0 / 250</span>
+            </div>
+          </div>
+
+          <button class="wish-submit-btn" id="wishSubmitBtn" type="submit">
+            <span class="wish-submit-text">શુભેચ્છા મોકલો ✦</span>
+          </button>
+          <p class="wish-status" id="wishStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <!-- 3D Interactive Carousel Deck of Wishes -->
+      <div class="wish-carousel-container" id="wishCarouselContainer">
+        <div class="wish-deck" id="wishDeck" tabindex="0" aria-label="મહેમાનોની શુભેચ્છાઓ. જોવા માટે સ્વાઇપ કરો અથવા એરો કીનો ઉપયોગ કરો.">
+          <!-- Cards rendered by JavaScript -->
+        </div>
+
+        <nav class="wish-nav" id="wishNav" aria-label="શુભેચ્છા નેવિગેશન">
+          <button class="wish-nav-btn wish-nav-prev" id="wishPrevBtn" type="button" aria-label="પાછલી શુભેચ્છા">‹</button>
+          <span class="wish-pagination" id="wishPagination" role="status" aria-live="polite">01 / 01</span>
+          <button class="wish-nav-btn wish-nav-next" id="wishNextBtn" type="button" aria-label="આગળની શુભેચ્છા">›</button>
+        </nav>
+        <p class="wish-deck-status" id="wishDeckStatus"></p>
+      </div>
+
+      <!-- RSVP -->
+      <div class="rsvp-box" id="rsvp">
+        <span class="rsvp-eyebrow">નિમંત્રણ સંપર્ક • RSVP</span>
+        <a class="rsvp-number" href="tel:+918866987545">+91 88669 87545</a>
+        <div class="rsvp-actions">
+          <a class="rsvp-btn" href="tel:+918866987545">કૉલ કરો</a>
+          <a class="rsvp-btn rsvp-btn--wa" href="https://wa.me/918866987545" target="_blank" rel="noopener">વોટ્સએપ</a>
+        </div>
+      </div>
+
+      <!-- the sign-off: the couple, and the day -->
+      <div class="cp-sign">
+        <p class="cp-couple" aria-label="વિવેક અને હેતલ"><span class="cp-couple__n cp-couple__n--groom">વિવેક</span><span class="cp-couple__amp" aria-hidden="true">&amp;</span><span class="cp-couple__n cp-couple__n--bride">હેતલ</span></p>
+        <p class="cp-sign-date"><span class="cp-sign-rule" aria-hidden="true"></span><span>૧૩ ડિસેમ્બર ૨૦૨૬</span><span class="cp-sign-rule" aria-hidden="true"></span></p>
+        <!-- the couple's monogram -->
+        <img class="cp-mark" src="assets/intro/vh_monogram_gold.webp" alt="" aria-hidden="true" width="800" height="553" loading="lazy" decoding="async" draggable="false" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       Music + the way around
+       The gramophone plays/pauses music.mp3; the compass opens a menu of
+       the sections. Both arrive with the hero (they sit under the intro
+       until then) and are pinned to the 480px column on desktop.
+       No autoplay and no crossorigin on the <audio> (R2 has no CORS):
+       the envelope's tap starts it — see startMusic() in script.js.
+       ============================================================ -->
+  <audio id="bgMusic" src="assets/music/music.mp3" loop preload="auto" aria-hidden="true"></audio>
+
+  <div class="site-controls" id="siteControls">
+    <button class="ctl-btn ctl-music" id="musicBtn" type="button" aria-label="સંગીત બંધ કરો" aria-pressed="true">
+      <img src="assets/music/music_icon_web.webp" alt="" width="189" height="200" draggable="false" />
+      <span class="ctl-notes" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <button class="ctl-btn ctl-nav" id="navBtn" type="button" aria-label="મેનુ ખોલો" aria-expanded="false" aria-controls="navMenu">
+      <img src="assets/music/navigation_button_web.webp" alt="" width="240" height="240" draggable="false" />
+    </button>
+  </div>
+
+  <nav class="nav-menu" id="navMenu" aria-label="વિભાગો" aria-hidden="true">
+    <div class="nav-scrim" data-nav-close></div>
+    <div class="nav-sheet">
+      <button class="nav-close" type="button" aria-label="મેનુ બંધ કરો" data-nav-close><i></i><i></i></button>
+      <p class="nav-eyebrow">વિવેક અને હેતલ</p>
+      <ul class="nav-list">
+        <li><a href="#hero">મુખપૃષ્ઠ</a></li>
+        <li><a href="#moments">અમારી પળો</a></li>
+        <li><a href="#scratchSection">તારીખ સાચવો</a></li>
+        <li class="nav-locked"><a href="#invite">નિમંત્રણ પત્રિકા</a></li>
+      </ul>
+      <p class="nav-head nav-locked">માંગલિક પ્રસંગો</p>
+      <ul class="nav-list nav-list--events nav-locked">
+        <li><a href="#ev-chowki"><span class="nav-day">૧૨</span><span class="nav-ev">મંડપ મુહૂર્ત</span></a></li>
+        <li><a href="#ev-mehendi"><span class="nav-day">૧૨</span><span class="nav-ev">હલ્દી રસમ</span></a></li>
+        <li><a href="#ev-dandiya"><span class="nav-day">૧૨</span><span class="nav-ev">ગરબા નાઈટ</span></a></li>
+        <li><a href="#ev-dinner"><span class="nav-day">૧૨</span><span class="nav-ev">ડિનર સમારંભ</span></a></li>
+        <li><a href="#ev-wedding"><span class="nav-day">૧૩</span><span class="nav-ev">શુભ લગ્ન</span></a></li>
+      </ul>
+      <ul class="nav-list nav-list--close nav-locked">
+        <li><a href="#countdown">શુભ ઘડી પ્રતીક્ષા</a></li>
+        <li><a href="#wishes">શુભેચ્છાઓ</a></li>
+      </ul>
+      <p class="nav-sealed-note">બાકીના પ્રસંગો જોવા માટે તારીખ સ્ક્રેચ કરો</p>
+    </div>
+  </nav>
+
+  <dialog id="lightbox">
+    <button id="close-photo" type="button" aria-label="ફોટો બંધ કરો">×</button>
+    <img src="" alt="વિવેક અને હેતલ" />
+    <p id="lightbox-caption"></p>
+  </dialog>
+
+</div><!-- /device-frame -->
+
+<script src="script.js?v=36" defer></script>
+</body>
+</html>
